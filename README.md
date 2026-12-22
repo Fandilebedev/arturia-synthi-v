@@ -62,3 +62,4 @@ Adopt one habit from day one: keep a written pin matrix sheet for every patch yo
 Arturia and Synthi V are trademarks of their respective owners. This page is an independent write up and is not affiliated with or endorsed by Arturia. Behaviour and available parameters can differ between plugin versions.
 
 <!-- m:7bf71d5398 -->
+
